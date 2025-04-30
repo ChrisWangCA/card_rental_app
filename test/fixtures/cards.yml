@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  suit: MyString
+  card: MyString
+  status: MyString
+  client_id: 1
+  rented_at: 2025-04-28 20:53:08
+
+two:
+  suit: MyString
+  card: MyString
+  status: MyString
+  client_id: 1
+  rented_at: 2025-04-28 20:53:08
